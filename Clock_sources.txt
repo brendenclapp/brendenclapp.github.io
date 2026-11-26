@@ -1,2 +1,5 @@
 (1) Amplifier Documentation:
 https://cdn-learn.adafruit.com/downloads/pdf/adafruit-max98357-i2s-class-d-mono-amp.pdf
+
+(2) Raspberry PI Documentation:
+https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#protocols
